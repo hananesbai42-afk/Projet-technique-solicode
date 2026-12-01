@@ -1,0 +1,23 @@
+
+[
+    {
+            "nom": "HTML5 / CSS3",
+            "image": "html.png",
+            "description": "Structure & Design"
+    },
+    {
+            "nom": "JavaScript",
+            "image": "script-java.png",
+            "description": "Interactivité & Dynamisme"
+    },
+    {
+            "nom": "React.js",
+            "image": "atome.png",
+            "description": "Applications Web"
+    },
+    {
+            "nom": "Git / GitHub",
+            "image": "programmation.png",
+            "description": "Gestion de projet"
+    }
+]
